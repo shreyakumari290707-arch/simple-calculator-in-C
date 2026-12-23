@@ -22,8 +22,8 @@ do{
 printf("choose your opperation\n");
 printf("1 add/2 sub/3 mul/4 div/5 power\n");
 printf("enter 1/2/3/4 accordingly\n");
-if(choice>=1&&choice<=5){
 scanf("%d",&choice);
+if(choice>=1&&choice<=5){
 printf("enter two numbers= ");
 scanf("%d%d",&a,&b);}
 switch(choice){
